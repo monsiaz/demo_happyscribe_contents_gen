@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Web developer adding captions - HappyScribe</title>
-    <meta name="description" content="A frontend developer embeds VTT tracks in HTML5 video and styles them with CSS to improve accessibility and SEO.">
+    <title>Web video publishing - HappyScribe</title>
+    <meta name="description" content="Publishers convert SRT to VTT using HappyScribe API to embed captions in HTML5 players, ensuring accessibility and browser support.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="canonical" href="https://monsiaz.github.io/demo_happyscribe_contents_gen/srt-to-vtt_use_1.html">
 
@@ -14,158 +14,138 @@
 <body>
   <header class='topbar'>
     <div class='container topbar-inner'>
-      <a class='brand' href='/'><img src='settings/web_assets/png-transparent-happy-scribe-logo-tech-companies.png' alt='HappyScribe logo'></a>
+      <a class='brand' href='/'><img src='settings/web_assets/header.png' class='hero-img' alt='Header'></a>
     </div>
   </header>
 
   <main class='container'>
      <nav id='toc' class='toc'></nav>
-     <h2>Why captions are a must for your web project</h2>
-<p class="alt-bg">💡 83% of viewers watch videos on mute — captions are essential.</p>
+     <p class="alt-bg">🕒 Les vidéos sous-titrées augmentent le temps de visionnage de 12%.</p>
 
-<p>Imagine you are building a landing page for a client’s new product demo. The hero video sits front and center, but when visitors scroll past, playback starts on mute. Without captions, your audience misses key messages and clicks away.</p>
+<h2>why converting srt to vtt matters for web video publishing</h2>
+<p>Imagine you are a marketing lead for a fast-growing e-commerce brand. You invest in high-quality video ads, how-to guides and customer stories to drive traffic and boost sales. You upload those videos to your website and share them on social channels. But only a fraction of viewers stick around past the first 10 seconds.</p>
 
-<p>As a web developer, you need a fast way to add captions and meet accessibility standards without extra back-and-forth with editors. You already have an SRT file from your marketing team. Now you need a VTT file that works smoothly with HTML5 <video> and custom CSS.</p>
+<p>One key reason is missing captions. Without proper subtitle files in WebVTT format, your HTML5 player can’t show on-screen text. Viewers in noisy environments or those who scroll with sound off move on. You lose engagement, social shares and a chance to build deeper connections.</p>
 
-<p>Adding captions boosts engagement, improves SEO, and keeps your project on track. You avoid late nights wrestling with format quirks, timer mismatches, or browser compatibility issues.</p>
+<p>On top of that, search engines can’t index SRT files properly. That limits your reach in organic search. You know captions help with SEO, but you also know manual conversion from SRT to VTT eats up your team’s time. You need a faster, reliable way to make every video accessible, searchable and shareable.</p>
 
-<p>In this guide, you’ll learn exactly how to convert SRT to VTT in minutes. We’ll walk through a simple workflow using HappyScribe’s online tools, highlight time-saving features, and show you best practices for integration and styling. Let’s dive in.</p>
-
-<h2>What you need to know about SRT and VTT formats</h2>
-
-<p>SubRip Text (SRT) is one of the oldest caption formats. It’s simple, human-readable, and widely supported by video players and editors. Web Video Text Tracks (WebVTT or VTT) is newer and built specifically for HTML5.</p>
-
-<p>Key differences:</p>
+<p>In this guide, you’ll learn how to convert SRT to VTT in minutes, with no heavy coding. We’ll walk you through a simple workflow using HappyScribe. You’ll see how you can:</p>
 <ul>
-  <li><strong>Time format</strong> – VTT uses <code>HH:MM:SS.mmm</code> while SRT uses <code>HH:MM:SS,mmm</code>.</li>
-  <li><strong>Metadata support</strong> – VTT offers cue settings for positioning, alignment, and styling.</li>
-  <li><strong>Browser support</strong> – most modern browsers prefer VTT for <track> elements.</li>
+  <li>Get correct timing and styling for captions.</li>
+  <li>Make your videos accessible to all viewers.</li>
+  <li>Improve SEO by letting search engines read your captions.</li>
 </ul>
 
-<p>If you upload an SRT file directly to a web page, you risk playback errors or missing cues. Converting to VTT unlocks native support in Chrome, Firefox, Safari, and Edge. Plus you can control caption look and placement with CSS rules tied to WebVTT cues.</p>
-
-<h2>SRT to VTT conversion in five simple steps</h2>
+<h2>your step by step guide to converting srt to vtt</h2>
+<p>This workflow is built for marketing teams, video editors and web developers who need a quick solution. You won’t write a single line of code. You only need your SRT file and a web browser.</p>
 
 <ol>
-  <li><strong>Prepare your SRT file.</strong> Check that your SRT file has correct timestamps and no unusual characters. Rename it to something clear, like <code>product-demo.srt</code>.</li>
-  <li><strong>Upload to HappyScribe.</strong> Sign in to your HappyScribe account, click “Upload,” and select your SRT file. Our platform instantly recognizes the format.</li>
-  <li><strong>Convert and edit.</strong> From the file dashboard, choose “Convert to VTT.” In moments, your file appears in the list. Open the subtitle editor to adjust any text or timing. The live preview shows how captions will display in-browser.</li>
-  <li><strong>Download your VTT file.</strong> Click “Export” and pick “WebVTT (.vtt).” Your file downloads in the correct format, ready for integration.</li>
-  <li><strong>Add captions to your site.</strong> Place your <code>.vtt</code> file on the server and link it in your HTML5 video tag:
-    <pre><code>&lt;video controls&gt;
-  &lt;source src="video.mp4" type="video/mp4"&gt;
-  &lt;track 
-    kind="captions" 
-    src="product-demo.vtt" 
-    srclang="en" 
-    label="English"&gt;
-&lt;/video&gt;
-</code></pre>
+  <li>
+    <strong>prepare your srt file</strong>
+    <p>Ensure your SRT is complete with accurate timestamps and readable text. If your file came from an old project, open it in a plain-text editor and check for any broken lines or missing time codes. Clean it up to avoid conversion errors.</p>
+  </li>
+  <li>
+    <strong>upload to happy scribe</strong>
+    <p>Log in to your HappyScribe account (or create one in seconds). From your dashboard, click “Add new file” and drag your SRT into the upload area. You’ll see a progress bar that usually completes in under a minute for files up to 60 minutes long.</p>
+  </li>
+  <li>
+    <strong>use the subtitle editor</strong>
+    <p>Once uploaded, select “Subtitles” and open the inline editor. You can:</p>
+    <ul>
+      <li>Adjust start and end times with a simple slider.</li>
+      <li>Edit text directly in each caption block.</li>
+      <li>Split or merge lines to match your player’s character limit.</li>
+    </ul>
+  </li>
+  <li>
+    <strong>export as vtt</strong>
+    <p>Click “Export” and choose “WebVTT (VTT)”. You’ll get a file formatted correctly for HTML5 video. No extra steps needed—every timestamp is adjusted for the VTT spec automatically.</p>
+  </li>
+  <li>
+    <strong>add to your web player</strong>
+    <p>In your HTML, include the VTT file like this:</p>
+    <pre>&lt;video controls&gt;
+  &lt;source src="myvideo.mp4" type="video/mp4"&gt;
+  &lt;track kind="subtitles" src="mycaptions.vtt" srclang="en" label="English"&gt;
+&lt;/video&gt;</pre>
+    <p>Test it on desktop and mobile to confirm captions appear and sync correctly.</p>
   </li>
 </ol>
 
-<p>This workflow is designed for non-coding pros. You don’t need a command line or extra software. If you run a small business site or manage multiple clients, HappyScribe’s clean interface keeps everything organized in one place.</p>
+<p>If you have multiple videos, repeat these steps or use HappyScribe’s batch upload feature to convert dozens of SRT files at once. You’ll save hours of manual work.</p>
 
-<h2>How to test and style your captions for a consistent experience</h2>
-
-<p>Once you’ve added your VTT file, it’s time to confirm captions look and behave as expected. First, load your page in various browsers and toggle captions on and off. Check that timing aligns with audio and text doesn’t overlap.</p>
-
-<p>To customize the look, use CSS rules targeting ::cue selectors. For example, you can set font, background, and position:</p>
-<pre><code>video::cue {
-  background-color: rgba(0, 0, 0, 0.8);
-  color: #fff;
-  font-size: 16px;
-  text-shadow: 1px 1px 2px #000;
-}
-</code></pre>
-
-<p>If you need more control over positioning or line length, you can add cue settings directly in your VTT file. Open the file in the subtitle editor and append options like:</p>
-<pre><code>00:01:00.000 --> 00:01:05.000 line:90% align:left
-This is a left-aligned caption near the top.
-</code></pre>
-
-<p>Testing and styling ensure that captions match your brand and remain legible on mobile and desktop screens. This effort pays off in better viewer retention and a polished user interface.</p>
-
-<h2>Tips for SEO and accessibility best practices</h2>
-
-<p>Search engines index captions, making your videos more discoverable in keyword searches. By having accurate text in VTT files, you provide crawlable content that improves organic reach.</p>
-
-<p>For accessibility, make sure your captions:</p>
-<ul>
-  <li>Include speaker labels when multiple people talk.</li>
-  <li>Describe important sounds, such as “[applause]” or “[door slams].”</li>
-  <li>Match speech exactly, including filler words and stutters if they add meaning.</li>
-</ul>
-
-<p>Test your page with screen readers and keyboard navigation. Make sure the <track> element is recognized and that captions load by default if required by law or best practice in your target market.</p>
-
-<h2>Key features that speed up caption workflows</h2>
-
-<p>HappyScribe is built for professionals who need fast, reliable subtitle tools. Here are three standout features that make SRT to VTT conversion a breeze:</p>
+<h2>boost your workflow with happy scribe tools</h2>
+<p>HappyScribe offers more than just simple file conversion. Here are three features that make life easier for web publishers and media teams.</p>
 
 <ul>
-  <li><strong>Interactive subtitle editor</strong> – Edit text and timings in a visual interface. See your changes in real time with the video preview, so you never guess if a caption is off by a few frames.</li>
-  <li><strong>Automatic transcription</strong> – Turn your raw video or audio into a text file in minutes. Even if you start with an SRT, you can run a fresh transcription to catch any missed lines or correct errors.</li>
-  <li><strong>API access</strong> – If you manage dozens of videos each week, our simple REST API lets you upload SRT files programmatically and receive VTT files without manual steps. Perfect for automated build scripts or CMS workflows.</li>
+  <li>
+    <strong>subtitle editor</strong>
+    <p>Our inline subtitle editor gives you full control. Adjust timing, correct typos, and split lines all in one interface. You won’t jump between apps or guess time codes.</p>
+  </li>
+  <li>
+    <strong>ai notetaker</strong>
+    <p>Turn your video’s spoken text into searchable notes instantly. Use them for blog posts, social snippets or SEO metadata. It’s a handy way to repurpose your content.</p>
+  </li>
+  <li>
+    <strong>api for developers</strong>
+    <p>If you have a dev team, our REST API lets you automate SRT-to-VTT conversion at scale. Trigger conversions from your CMS or CI/CD pipeline. You only need simple HTTP calls—no SDK setup needed.</p>
+  </li>
 </ul>
 
-<p>Other handy tools include batch conversion, custom style templates for cues, and the ability to duplicate projects for A/B testing or localized versions. All your assets live in a central dashboard, making collaboration with designers and content teams effortless.</p>
-
-<h3>Key takeaways</h3>
+<h3>key takeaways</h3>
 <ul>
-  <li>Convert SRT to VTT in minutes using HappyScribe’s online workflow with no coding.</li>
-  <li>Use CSS and WebVTT cue settings to style and position captions for a polished look.</li>
-  <li>Leverage features like the subtitle editor, automatic transcription, and API to save time.</li>
+  <li>WebVTT is required for HTML5 players and SEO indexing.</li>
+  <li>HappyScribe turns SRT to VTT in minutes, with no coding.</li>
+  <li>Subtitle editor, AI notetaker and API tools speed up your publishing.</li>
 </ul>
 
-<h3>Mini FAQ</h3>
-<div class="accordion" id="accordionFAQ">
+<h3>mini faq</h3>
+<div class="accordion" id="faq">
   <div class="accordion-item">
-    <h2 class="accordion-header" id="headingOne">
-      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-        Why can’t I just upload an SRT file in my HTML5 video tag?
+    <h2 class="accordion-header" id="faqHeadingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne">
+        Do I need technical skills to convert SRT to VTT with HappyScribe?
       </button>
     </h2>
-    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionFAQ">
+    <div id="faqCollapseOne" class="accordion-collapse collapse show">
       <div class="accordion-body">
-        Most browsers expect WebVTT for the <track> element. While some players accept SRT, you risk missing cues or seeing format errors. Converting to VTT ensures compatibility and gives you access to styling and positioning settings.
+        No. The process is entirely visual. Just upload your SRT file, edit any text or timing, and export as VTT. You don’t need to touch code.
       </div>
     </div>
   </div>
   <div class="accordion-item">
-    <h2 class="accordion-header" id="headingTwo">
-      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo">
-        How do I fix overlapping captions after conversion?
+    <h2 class="accordion-header" id="faqHeadingTwo">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo">
+        Can I batch convert multiple SRT files at once?
       </button>
     </h2>
-    <div id="collapseTwo" class="accordion-collapse collapse show" aria-labelledby="headingTwo" data-bs-parent="#accordionFAQ">
+    <div id="faqCollapseTwo" class="accordion-collapse collapse show">
       <div class="accordion-body">
-        Open the VTT file in HappyScribe’s subtitle editor and adjust cue timings. You can drag the start or end of each caption to prevent overlap. Use the preview pane to confirm that no two captions display at the same time.
+        Yes. Use the batch upload option in your dashboard. Select all your SRT files and export them as a set of VTTs in one click.
       </div>
     </div>
   </div>
   <div class="accordion-item">
-    <h2 class="accordion-header" id="headingThree">
-      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
-        Can I add multiple language tracks with HappyScribe?
+    <h2 class="accordion-header" id="faqHeadingThree">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree">
+        How long before I can add the VTT file to my site?
       </button>
     </h2>
-    <div id="collapseThree" class="accordion-collapse collapse show" aria-labelledby="headingThree" data-bs-parent="#accordionFAQ">
+    <div id="faqCollapseThree" class="accordion-collapse collapse show">
       <div class="accordion-body">
-        Yes. Upload separate transcripts for each language and convert them to VTT. Download each file and reference them in your HTML using multiple <track> tags with different <code>srclang</code> and <code>label</code> attributes.
+        Most files under an hour finish processing in under 60 seconds. After that, download and add to your site immediately—no waiting for manual edits.
       </div>
     </div>
   </div>
 </div>
 
-<h2>Your next steps for flawless web captions</h2>
+<h2>streamlining your next web video launch</h2>
+<p>By converting your SRT files to VTT with HappyScribe, you’ll ensure every viewer can follow along, search engines can index your captions and your team can focus on creating new content instead of battling subtitle formats.</p>
 
-<p>Ready to turn your SRT files into WebVTT with confidence? Sign up for a free HappyScribe trial and start converting today. Explore our subtitle editor, test the API, or simply upload your files to see how fast it really is.</p>
+<p>Ready to make your videos more engaging, accessible and SEO-friendly? Sign up for HappyScribe and see how fast you can go from SRT to VTT. Your audience is waiting, and with captions, they’ll stick around longer.</p>
 
-<p>You’ll not only deliver accessible and engaging videos, you’ll also save hours on manual fixes and extra revisions. With captions in place, your site will reach more viewers, rank better in searches, and keep attention on your story.</p>
-
-<p><i>Empower your web videos with seamless SRT to VTT conversion and set a new standard for accessibility and engagement.</i></p>
-     <p><a href="srt-to-vtt.html">&larr; Back to converter landing</a></p><h2>More Use Cases</h2><ul><li><a href="srt-to-vtt_use_2.html">Video editor preparing deliverables</a></li><li><a href="srt-to-vtt_use_3.html">Online course creator</a></li><li><a href="srt-to-vtt_use_4.html">Live streaming producer</a></li><li><a href="srt-to-vtt_use_5.html">Social media manager</a></li><li><a href="srt-to-vtt_use_6.html">Accessibility consultant</a></li><li><a href="srt-to-vtt_use_7.html">Localization team lead</a></li><li><a href="srt-to-vtt_use_8.html">SaaS product owner</a></li><li><a href="srt-to-vtt_use_9.html">Digital marketing specialist</a></li><li><a href="srt-to-vtt_use_10.html">Podcast producer</a></li></ul>
+<p><i>Start converting your subtitles in minutes and watch engagement climb.</i></p>
+     <p><a href="srt-to-vtt.html">&larr; Back to converter landing</a></p><h2>More Use Cases</h2><ul><li><a href="srt-to-vtt_use_2.html">E-learning courses</a></li><li><a href="srt-to-vtt_use_3.html">Film post-production</a></li><li><a href="srt-to-vtt_use_4.html">Corporate training videos</a></li><li><a href="srt-to-vtt_use_5.html">Social media content</a></li><li><a href="srt-to-vtt_use_6.html">Accessibility compliance</a></li><li><a href="srt-to-vtt_use_7.html">Live event recordings</a></li><li><a href="srt-to-vtt_use_8.html">Podcast video captions</a></li><li><a href="srt-to-vtt_use_9.html">Streaming platform ingestion</a></li><li><a href="srt-to-vtt_use_10.html">Technical documentation videos</a></li></ul>
   </main>
 
   <footer>
