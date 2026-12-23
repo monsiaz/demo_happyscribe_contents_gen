@@ -1,4 +1,6 @@
 # Ignore secrets file
-keys.txt 
+keys.txt
+.env
 __pycache__/
 .venv/
+.DS_Store
